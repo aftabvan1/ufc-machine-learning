@@ -1,0 +1,5 @@
+pandas
+numpy
+scikit-learn
+joblib
+UFC_Data_Scraper
