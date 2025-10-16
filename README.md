@@ -1,0 +1,1 @@
+Created by Aftab Shaikh UFC Matchup Predictor uses historical UFC fight data, engineered fighter profiles, and an ensemble of RandomForest and LogisticRegression models to forecast head-to-head outcomes. The CLI lets you search fighters, compare their stats, and view projected winners with win probabilities, giving a quick read on likely matchups.
